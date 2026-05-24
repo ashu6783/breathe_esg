@@ -1,0 +1,30 @@
+# Render blueprint. Push this repo, then in Render: New > Blueprint, point it at
+# the repo. It provisions one web service (the Docker image above) and a free
+# Postgres database, wired together. The app serves the React UI, the REST API,
+# and Django admin from a single origin (so there is no CORS to configure).
+services:
+  - type: web
+    name: breathe-esg
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: "false"
+      # Render serves the app at <name>.onrender.com; the leading dot matches it.
+      - key: ALLOWED_HOSTS
+        value: ".onrender.com"
+      # Needed for the Django admin login form over HTTPS.
+      - key: CSRF_TRUSTED_ORIGINS
+        value: "https://*.onrender.com"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: breathe-esg-db
+          property: connectionString
+
+databases:
+  - name: breathe-esg-db
+    plan: free

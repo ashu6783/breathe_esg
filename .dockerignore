@@ -1,0 +1,14 @@
+# build artifacts and local cruft that must never enter the image
+**/__pycache__/
+**/*.pyc
+backend/.venv/
+backend/venv/
+backend/db.sqlite3
+backend/staticfiles/
+backend/frontend_dist/
+frontend/node_modules/
+frontend/dist/
+.git/
+.gitignore
+*.md
+.DS_Store

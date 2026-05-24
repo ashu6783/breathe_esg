@@ -1,0 +1,15 @@
+{
+  "export_source": "navan",
+  "exported_at": "2026-05-01T09:00:00Z",
+  "expenses": [
+    {"expense_id": "EXP-1001", "category": "FLIGHT", "date": "2026-03-04", "origin": "DEL", "destination": "BOM", "passengers": 1, "fare": 8200, "currency": "INR"},
+    {"expense_id": "EXP-1002", "category": "FLIGHT", "date": "2026-03-11", "origin": "BLR", "destination": "LHR", "passengers": 2, "fare": 142000, "currency": "INR"},
+    {"expense_id": "EXP-1003", "category": "FLIGHT", "date": "2026-03-18", "origin": "DEL", "destination": "JFK", "passengers": 1, "distance_km": 11770, "fare": 98000, "currency": "INR"},
+    {"expense_id": "EXP-1004", "category": "HOTEL", "date": "2026-03-11", "city": "London", "country": "GB", "nights": 4, "fare": 96000, "currency": "INR"},
+    {"expense_id": "EXP-1005", "category": "GROUND", "date": "2026-03-05", "mode": "taxi", "distance_km": 42, "fare": 1100, "currency": "INR"},
+    {"expense_id": "EXP-1006", "category": "GROUND", "date": "2026-03-06", "mode": "rental", "distance": 85, "distance_unit": "mi", "fare": 3200, "currency": "INR"},
+    {"expense_id": "EXP-1007", "category": "FLIGHT", "date": "2026-03-20", "origin": "BOM", "destination": "ZZZ", "passengers": 1, "fare": 5000, "currency": "INR"},
+    {"expense_id": "EXP-1008", "category": "GROUND", "date": "2026-03-21", "mode": "taxi", "fare": 600, "currency": "INR"},
+    {"expense_id": "EXP-1009", "category": "RAIL", "date": "2026-03-22", "origin": "Pune", "destination": "Mumbai", "fare": 900, "currency": "INR"}
+  ]
+}
